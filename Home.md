@@ -3,6 +3,6 @@ Here's you can see something that you may confuse about
 Mail+ plugin. Some tutorial and a few information will be shown here.
 
 Index of Contents:
-* How to Send Mail
+* [How to Send Mail](https://github.com/TiveCS/Spigot-Mail/wiki/How-to-send-mail)
 * config.yml Tutorial
 * message.yml Tutorial
